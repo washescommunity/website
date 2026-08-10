@@ -399,5 +399,13 @@ export const dadosComiteDiretivo = {
       linkedinUrl: "https://www.linkedin.com/in/awdren-font%C3%A3o-5087b121/",
       lattesUrl: "http://lattes.cnpq.br/0597440372595970",
     },
+    {
+      imgSrc: "./assets/imgs/Allyson Allex.jpg",
+      name: "Allysson Allex Araújo",
+      university: "Universidade Federal do Cariri",
+      memberType: "Coordenador",
+      linkedinUrl: "https://www.linkedin.com/in/allyssonaraujo/",
+      lattesUrl: "http://lattes.cnpq.br/1768955171390815",
+    },
   ],
 }
