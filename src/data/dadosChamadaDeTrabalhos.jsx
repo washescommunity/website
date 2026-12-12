@@ -331,7 +331,21 @@ export const dadosChamadaDeTrabalho = {
 2027: [
   {
     titulo: "Instrução para Submissão",
-    conteudo: `Em Breve`,
+    conteudo: `
+    Todas as submissões devem seguir o estilo de formatação dos eventos da Sociedade Brasileira de Computação (SBC) e serem enviadas por meio da plataforma JEMS3: <a href="https://jems3.sbc.org.br/washes2027" target="_blank"> <u> https://jems3.sbc.org.br/washes2027 </u> </a>.
+    </br></br>
+    Os artigos podem ser escritos em português ou inglês e devem ser submetidos em formato PDF.
+    </br></br>
+    Esta edição do WASHES compreenderá as seguintes categorias de artigos:
+    <li><b>Artigos Completos (até 10 páginas, com limite de duas páginas adicionais para referências)</b>, apresentando um resultado de interesse para o avanço da pesquisa na área. Artigos que descrevem modelos, métodos, estudos experimentais e relatos de experiência industrial são bem-vindos;</li>
+    <li><b>Artigos Curtos (até 5 páginas, com limite de uma página adicional para referências)</b>, descrevendo trabalhos em andamento, ou um projeto de pesquisa, ferramenta ou técnica, ou contendo perspectivas de pesquisa nos temas do workshop. Este tipo de artigo será avaliado seguindo os mesmos critérios da categoria “artigos completos”, tendo como peso o potencial de discussão que o artigo pode gerar no workshop.</li>
+    </br></br>
+    As submissões devem ser realizadas de acordo com o sistema duplo-anônimo, omitindo-se qualquer identificação de seus autores (atenção ao uso de nomes de pessoas autoras diretamente ou em citações de artigos, projetos, instituições, ferramentas, agradecimentos, repositórios, links, entre outros), bem como de seus revisores. Artigos que não atenderem ao sistema de duplo-anônimo serão rejeitados <i>(desk-reject)</i>. 
+    </br></br>
+    De forma a promover transparência e reprodutibilidade das pesquisas, recomenda-se a adoção de práticas de Ciência Aberta, com o compartilhamento, de forma anonimizada, de artefatos, dados e outros conteúdos relevantes, em repositórios públicos como Zenodo ou Figshare.
+    </br></br>
+    As pessoas autoras devem comprometer-se a cumprir o Código de Conduta da SBC para autores e publicações, disponível no site da SBC. Em especial, no que compete ao uso de IA Generativa, nesta edição do WASHES, será exigida a inclusão de uma seção, não numerada, intitulada “Declaração do Uso de Inteligência Artificial”, logo antes da seção de “Referências”. Nessa seção, as pessoas autoras devem declarar o uso de tecnologias de IA Generativa (quando aplicável), detalhando ferramentas e finalidades. Importante ressaltar que essa seção não será considerada na contagem do número de páginas do conteúdo do artigo. Para maiores informações, consulte o Código de Conduta no site da SBC (<a href="https://sol.sbc.org.br/index.php/indice/conduta" target="_blank"> <u> https://sol.sbc.org.br/index.php/indice/conduta </u> </a>).
+    `,
   },
   {
     titulo: "Datas Importantes",
@@ -339,7 +353,13 @@ export const dadosChamadaDeTrabalho = {
   },
   {
     titulo: "Publicação dos Trabalhos",
-    conteudo: `Em Breve`
+    conteudo: `
+    Os artigos aceitos serão indexados com DOI e publicados nos anais do evento, que serão disponibilizados online na SBC OpenLib (SOL), o portal de conteúdo da SBC, na série Anais do Workshop sobre Aspectos Sociais, Humanos e Econômicos de Software - WASHES, a ser disponibilizada no link: <a href="https://sol.sbc.org.br/index.php/washes" target="_blank"> <u> https://sol.sbc.org.br/index.php/washes </u> </a>.
+    </br></br>
+    A publicação do artigo é condicionada à inscrição de pelo menos uma das pessoas autoras e à apresentação presencial do artigo no CSBC 2027.
+    </br></br>
+    As pessoas autoras dos melhores artigos serão convidadas a submeterem versões estendidas para o periódico iSys - <i>Journal of Information Systems</i>.
+    `
   }
 ],
 };

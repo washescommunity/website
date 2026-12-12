@@ -368,6 +368,22 @@ export const dadosComiteDiretivo = {
 
   2027: [
     {
+      imgSrc: "./assets/imgs/Allyson Allex.jpg",
+      name: "Allysson Allex Araújo",
+      university: "Universidade Federal do Cariri",
+      memberType: "Coordenador",
+      linkedinUrl: "https://www.linkedin.com/in/allyssonaraujo/",
+      lattesUrl: "http://lattes.cnpq.br/1768955171390815",
+    },
+    {
+      imgSrc: "./assets/imgs/Awdren Fontão.jpg",
+      name: "Awdren Fontão",
+      university: "Universidade Federal do Mato Grosso do Sul",
+      memberType: "Membro Permanente",
+      linkedinUrl: "https://www.linkedin.com/in/awdren-font%C3%A3o-5087b121/",
+      lattesUrl: "http://lattes.cnpq.br/0597440372595970",
+    },
+    {
       imgSrc: "./assets/imgs/Davi Viana.jpeg",
       name: "Davi Viana",
       university: "Universidade Federal do Maranhão",
@@ -390,22 +406,6 @@ export const dadosComiteDiretivo = {
       memberType: "Membro Permanente",
       linkedinUrl: "https://www.linkedin.com/in/profrodrigosantos/",
       lattesUrl: "http://lattes.cnpq.br/8613736894676086",
-    },
-    {
-      imgSrc: "./assets/imgs/Awdren Fontão.jpg",
-      name: "Awdren Fontão",
-      university: "Universidade Federal do Mato Grosso do Sul",
-      memberType: "Membro Permanente",
-      linkedinUrl: "https://www.linkedin.com/in/awdren-font%C3%A3o-5087b121/",
-      lattesUrl: "http://lattes.cnpq.br/0597440372595970",
-    },
-    {
-      imgSrc: "./assets/imgs/Allyson Allex.jpg",
-      name: "Allysson Allex Araújo",
-      university: "Universidade Federal do Cariri",
-      memberType: "Coordenador",
-      linkedinUrl: "https://www.linkedin.com/in/allyssonaraujo/",
-      lattesUrl: "http://lattes.cnpq.br/1768955171390815",
     },
   ],
 }

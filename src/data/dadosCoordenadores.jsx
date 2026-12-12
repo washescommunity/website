@@ -274,7 +274,7 @@ export const dadosCoordenadores = {
     },
     {
       imgSrc: "./assets/imgs/Carla Bezerra.jpeg",
-      name: "Carla Bezerra",
+      name: "Carla Ilane Moreira Bezerra",
       university: "Universidade Federal do Ceará",
       memberType: "Coordenadora",
       linkedinUrl: "https://www.linkedin.com/in/carla-bezerra-85916b294/",
@@ -288,13 +288,5 @@ export const dadosCoordenadores = {
       linkedinUrl: "https://www.linkedin.com/in/luciana-zaina-53a1a616/",
       lattesUrl: "http://lattes.cnpq.br/0192085115595443",
     },
-    {
-      imgSrc: "./assets/imgs/Estela Miranda.png",
-      name: "Estela Miranda",
-      university: "Universidade Federal de Viçosa",
-      memberType: "Social Media Chair",
-      linkedinUrl: "https://www.linkedin.com/in/estelamirandabatista/",
-      lattesUrl: "http://lattes.cnpq.br/0016446811901913"
-    }
   ],
 };
