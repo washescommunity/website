@@ -286,7 +286,13 @@ To suppress this warning, you need to explicitly provide the \`palette.${t}Chann
     De forma a promover transparência e reprodutibilidade das pesquisas, recomenda-se a adoção de práticas de Ciência Aberta, com o compartilhamento, de forma anonimizada, de artefatos, dados e outros conteúdos relevantes, em repositórios públicos como Zenodo ou Figshare.
     </br></br>
     As pessoas autoras devem comprometer-se a cumprir o Código de Conduta da SBC para autores e publicações, disponível no site da SBC. Em especial, no que compete ao uso de IA Generativa, nesta edição do WASHES, será exigida a inclusão de uma seção, não numerada, intitulada “Declaração do Uso de Inteligência Artificial”, logo antes da seção de “Referências”. Nessa seção, as pessoas autoras devem declarar o uso de tecnologias de IA Generativa (quando aplicável), detalhando ferramentas e finalidades. Importante ressaltar que essa seção não será considerada na contagem do número de páginas do conteúdo do artigo. Para maiores informações, consulte o Código de Conduta no site da SBC (<a href="https://sol.sbc.org.br/index.php/indice/conduta" target="_blank"> <u> https://sol.sbc.org.br/index.php/indice/conduta </u> </a>).
-    `},{titulo:"Datas Importantes",conteudo:"Em Breve"},{titulo:"Publicação dos Trabalhos",conteudo:`
+    `},{titulo:"Datas Importantes",conteudo:`
+    <li><strong>Submissão:</strong> 01/03/2027 </li>
+    <li><strong>Notificação de Aceite:</strong>  03/05/2027 </li>
+    <li><strong>Envio da Versão Final:</strong> 17/05/2027 </li>
+    <li><strong>Prazo de Inscrição das Pessoas Autoras:</strong> 24/05/2027 </li>
+    <li><strong>Realização do CSBC 2025:</strong> 1 a 5 de agosto de 2027 </li>
+    `},{titulo:"Publicação dos Trabalhos",conteudo:`
     Os artigos aceitos serão indexados com DOI e publicados nos anais do evento, que serão disponibilizados online na SBC OpenLib (SOL), o portal de conteúdo da SBC, na série Anais do Workshop sobre Aspectos Sociais, Humanos e Econômicos de Software - WASHES, a ser disponibilizada no link: <a href="https://sol.sbc.org.br/index.php/washes" target="_blank"> <u> https://sol.sbc.org.br/index.php/washes </u> </a>.
     </br></br>
     A publicação do artigo é condicionada à inscrição de pelo menos uma das pessoas autoras e à apresentação presencial do artigo no CSBC 2027.
