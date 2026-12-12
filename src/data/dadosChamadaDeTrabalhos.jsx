@@ -349,7 +349,13 @@ export const dadosChamadaDeTrabalho = {
   },
   {
     titulo: "Datas Importantes",
-    conteudo: `Em Breve`,
+    conteudo: `
+    <li><strong>Submissão:</strong> 01/03/2027 </li>
+    <li><strong>Notificação de Aceite:</strong>  03/05/2027 </li>
+    <li><strong>Envio da Versão Final:</strong> 17/05/2027 </li>
+    <li><strong>Prazo de Inscrição das Pessoas Autoras:</strong> 24/05/2027 </li>
+    <li><strong>Realização do CSBC 2025:</strong> 1 a 5 de agosto de 2027 </li>
+    `,
   },
   {
     titulo: "Publicação dos Trabalhos",
