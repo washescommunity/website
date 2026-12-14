@@ -1,9 +1,19 @@
 export const dadosTimelineQuemSomos = [
   {
+    year: "2026",
+    title: "Décima Primeira edição",
+    description:
+      `Realizado em Gramado/RS, o WASHES teve 21 artigos publicados.</br>
+      Evento coalocado com  <u> <a href="https://csbc.sbc.org.br/2026/" target="_blank"> CSBC 2026</a></u>. </br> 
+      <u><a href="https://sol.sbc.org.br/index.php/washes/issue/view/1696" target="_blank"> Saiba mais! </a></u>`,
+  },
+  {
     year: "2025",
     title: "Décima edição",
     description:
-      `Será realizado em Maceió/AL. O prazo para submissão é até 10 de março de 2025, submeta já o seu artigo!.`,
+      `Realizado em Maceió/AL, o WASHES teve 16 artigos publicados.</br>
+      Evento coalocado com  <u> <a href="https://csbc.sbc.org.br/2025/" target="_blank"> CSBC 2025</a></u>. </br> 
+      <u><a href="https://sol.sbc.org.br/index.php/washes/issue/view/1530" target="_blank"> Saiba mais! </a></u>`,
   },
   {
     year: "2024",
