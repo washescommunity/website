@@ -1,5 +1,11 @@
 export const dadosTimelineQuemSomos = [
   {
+    year: "2027",
+    title: "Décima Segunda edição",
+    description:
+      `Será realizado em Manaus/AM, nos dias 01 a 05 de Agosto de 2027.`,
+  },
+  {
     year: "2026",
     title: "Décima Primeira edição",
     description:
